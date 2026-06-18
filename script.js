@@ -38,7 +38,21 @@ function afficherGrille(){
     };
 } 
 
+window.addEventListener('keydown', (evenement) => {
+
+    let ancienneCase = document.querySelector('.selected')
+
+    if (ancienneCase){
+        let toucheSelectionne = evenement.key
+        if (toucheSelectionne >= 1 && toucheSelectionne <= 9){
+            ancienneCase.textContent = toucheSelectionne 
+        }
+    }
+
+})
+
 grill[0][0] = 5;
 grill[4][4] = 9;
 
 afficherGrille()
+
