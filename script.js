@@ -17,6 +17,15 @@ function afficherGrille(){
 
             caseHtml.addEventListener('click', () => {
                 console.log(`Clic sur la ligne ${ligne}, colonne ${colonne}`);
+
+                let ancienneCase = document.querySelector('.selected')
+
+
+                if (ancienneCase){
+                    ancienneCase.classList.remove('selected')
+                }
+
+                caseHtml.classList.add('selected')
             })
 
             caseHtml.classList.add('cell');

@@ -28,3 +28,9 @@ body {
     font-weight: bold;
     cursor: pointer;
 }
+
+/* Style pour la case sélectionnée */
+.cell.selected {
+    background-color: #b3e5fc; /* Un joli bleu clair */
+    outline: 2px solid #0288d1;
+}
