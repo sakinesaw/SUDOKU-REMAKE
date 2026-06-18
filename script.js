@@ -15,9 +15,15 @@ function afficherGrille(){
         for (let colonne = 0; colonne < 9 ; colonne++ ){
             let caseHtml = document.createElement('div');
             caseHtml.classList.add('cell');
+            if (grill[ligne][colonne] !== null){
+                caseHtml.textContent = grill[ligne][colonne]
+            }
             sudokuGrill.appendChild(caseHtml)
         }
     };
 } 
+
+grill[0][0] = 5;
+grill[4][4] = 9;
 
 afficherGrille()
