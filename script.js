@@ -52,13 +52,20 @@ window.addEventListener('keydown', (evenement) => {
             let l = ancienneCase.dataset.ligne;
             let c = ancienneCase.dataset.colonne;
             grill[l][c] = Number(toucheSelectionne);
+            console.table(grill)
+        }
+
+        if (toucheSelectionne === 'Backspace' || toucheSelectionne === 'Delete' ){
+            ancienneCase.textContent = "" 
+            let l = ancienneCase.dataset.ligne;
+            let c = ancienneCase.dataset.colonne;
+            grill[l][c] = null;
+            console.table(grill)
         }
     }
 
 })
 
-
-console.log(grill)
 
 grill[0][0] = 5;
 grill[4][4] = 9;
