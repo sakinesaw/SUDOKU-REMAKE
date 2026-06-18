@@ -13,7 +13,10 @@ function afficherGrille(){
 
     for (let ligne = 0; ligne < 9; ligne++ ){
         for (let colonne = 0; colonne < 9 ; colonne++ ){
+
             let caseHtml = document.createElement('div');
+            caseHtml.dataset.ligne = ligne;
+            caseHtml.dataset.colonne = colonne;
 
             caseHtml.addEventListener('click', () => {
                 console.log(`Clic sur la ligne ${ligne}, colonne ${colonne}`);
@@ -46,10 +49,16 @@ window.addEventListener('keydown', (evenement) => {
         let toucheSelectionne = evenement.key
         if (toucheSelectionne >= 1 && toucheSelectionne <= 9){
             ancienneCase.textContent = toucheSelectionne 
+            let l = ancienneCase.dataset.ligne;
+            let c = ancienneCase.dataset.colonne;
+            grill[l][c] = Number(toucheSelectionne);
         }
     }
 
 })
+
+
+console.log(grill)
 
 grill[0][0] = 5;
 grill[4][4] = 9;
