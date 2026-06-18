@@ -14,7 +14,13 @@ function afficherGrille(){
     for (let ligne = 0; ligne < 9; ligne++ ){
         for (let colonne = 0; colonne < 9 ; colonne++ ){
             let caseHtml = document.createElement('div');
+
+            caseHtml.addEventListener('click', () => {
+                console.log(`Clic sur la ligne ${ligne}, colonne ${colonne}`);
+            })
+
             caseHtml.classList.add('cell');
+
             if (grill[ligne][colonne] !== null){
                 caseHtml.textContent = grill[ligne][colonne]
             }
