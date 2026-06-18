@@ -66,6 +66,28 @@ window.addEventListener('keydown', (evenement) => {
 
 })
 
+function verifierLigne(indexLigne){
+    let chiffreVu = []
+    for (let i=0; i < 9; i++){
+
+        let valeur = grill[indexLigne][i]
+
+        if (valeur === null){
+            continue
+        }
+
+        else if (chiffreVu.includes(valeur)){
+            return false
+        }
+
+        else {
+            chiffreVu.push(valeur)
+        }
+    }
+    return true
+
+}
+
 
 grill[0][0] = 5;
 grill[4][4] = 9;
